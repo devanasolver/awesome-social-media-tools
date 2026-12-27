@@ -326,5 +326,13 @@
     "license": "MIT",
     "verified": "2026-10-18",
     "last_commit": "2026-10-05"
+  },
+  {
+    "repo": "Xyper-market/xyper-market-agent",
+    "category": "auto",
+    "description": "Codex agent for publishing X campaign posts and submitting them to [Xyper Market](https://xyper.market); requires an X session, Codex access and Unit Zero gas funds (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-27",
+    "last_commit": "2026-07-20"
   }
 ]
