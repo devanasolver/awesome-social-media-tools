@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add Xyper Market Agent to Automation and bots.
+
 ## 2026-10-18
 
 - First version: 41 verified repos in 8 categories.

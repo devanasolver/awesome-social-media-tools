@@ -66,6 +66,7 @@ Bots and agents that post, reply or reshare. Check each network's rules before y
 - [activepieces/activepieces](https://github.com/activepieces/activepieces) ![stars](https://img.shields.io/github/stars/activepieces/activepieces?style=flat&label=%E2%98%85) - No-code automation with social media and AI pieces. _(check repo)_
 - [huginn/huginn](https://github.com/huginn/huginn) ![stars](https://img.shields.io/github/stars/huginn/huginn?style=flat&label=%E2%98%85) - Build agents that watch the web and act for you, including posting and alerts. _(MIT)_
 - [n8n-io/n8n](https://github.com/n8n-io/n8n) ![stars](https://img.shields.io/github/stars/n8n-io/n8n?style=flat&label=%E2%98%85) - Workflow automation with many social network nodes. Fair-code license, check terms. _(check repo)_
+- [Xyper-market/xyper-market-agent](https://github.com/Xyper-market/xyper-market-agent) ![stars](https://img.shields.io/github/stars/Xyper-market/xyper-market-agent?style=flat&label=%E2%98%85) - Codex agent for publishing X campaign posts and submitting them to [Xyper Market](https://xyper.market); requires an X session, Codex access and Unit Zero gas funds (by the author). _(MIT)_
 
 ## Public data and listening
 
