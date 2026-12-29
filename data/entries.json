@@ -326,5 +326,13 @@
     "license": "MIT",
     "verified": "2026-10-18",
     "last_commit": "2026-10-05"
+  },
+  {
+    "repo": "tokportal/tokportal-mcp",
+    "category": "scheduler",
+    "description": "Schedule posts and track results on TikTok and Instagram accounts operated by human managers. Paid managed accounts. (by the author)",
+    "license": "MIT",
+    "verified": "2026-12-29",
+    "last_commit": "2026-12-28"
   }
 ]

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added the TokPortal MCP connector under Schedulers and publishing.
+
 ## 2026-10-18
 
 - First version: 41 verified repos in 8 categories.

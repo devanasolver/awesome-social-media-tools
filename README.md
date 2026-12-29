@@ -41,6 +41,7 @@ Plan and publish posts to many networks.
 - [getopenpost/openpost](https://github.com/getopenpost/openpost) ![stars](https://img.shields.io/github/stars/getopenpost/openpost?style=flat&label=%E2%98%85) - Create, adapt, schedule and track social posts. Self-hostable. _(AGPL-3.0)_
 - [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) ![stars](https://img.shields.io/github/stars/gitroomhq/postiz-app?style=flat&label=%E2%98%85) - Self-hostable social media scheduler with AI helpers and many network integrations. _(AGPL-3.0)_
 - [inovector/mixpost](https://github.com/inovector/mixpost) ![stars](https://img.shields.io/github/stars/inovector/mixpost?style=flat&label=%E2%98%85) - Self-hosted social media management software for Laravel. _(MIT)_
+- [tokportal/tokportal-mcp](https://github.com/tokportal/tokportal-mcp) ![stars](https://img.shields.io/github/stars/tokportal/tokportal-mcp?style=flat&label=%E2%98%85) - Schedule posts and track results on TikTok and Instagram accounts operated by human managers. Paid managed accounts. (by the author) _(MIT)_
 
 ## API clients and SDKs
 
