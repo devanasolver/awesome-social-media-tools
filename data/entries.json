@@ -326,5 +326,13 @@
     "license": "MIT",
     "verified": "2026-10-18",
     "last_commit": "2026-10-05"
+  },
+  {
+    "repo": "Zumpo/release-announcer-action",
+    "category": "auto",
+    "description": "Announces GitHub releases on connected social accounts (by the author). Requires a Zumpo key, with two free connections and separate X publishing fees.",
+    "license": "MIT",
+    "verified": "2026-12-29",
+    "last_commit": "2026-12-18"
   }
 ]
